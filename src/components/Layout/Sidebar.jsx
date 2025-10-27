@@ -9,6 +9,7 @@ import {
   Leaf,
   Zap
 } from 'lucide-react';
+import bioboxLogo from '../../assets/biobox-logo.png';
 
 const Sidebar = ({ currentPage, onNavigate, collapsed, onToggleCollapse }) => {
   const menuItems = [
@@ -27,13 +28,17 @@ const Sidebar = ({ currentPage, onNavigate, collapsed, onToggleCollapse }) => {
       {/* Logo */}
       <div className="p-4 border-b border-gray-200 dark:border-gray-700">
         <div className="flex items-center space-x-3">
-          <div className="w-8 h-8 bg-gradient-to-br from-primary-600 to-primary-800 rounded-lg flex items-center justify-center">
-            <Leaf className="w-5 h-5 text-white" />
+          <div className="w-8 h-8 flex items-center justify-center">
+            <img 
+              src={bioboxLogo} 
+              alt="BioBox Logo" 
+              className="w-8 h-8 object-contain"
+            />
           </div>
           {!collapsed && (
             <div>
-              <h1 className="text-lg font-bold text-gray-900 dark:text-white">BioBox X</h1>
-              <p className="text-xs text-gray-500 dark:text-gray-400">Smart Monitoring</p>
+              <h1 className="text-lg font-bold text-gray-900 dark:text-white">BioBox</h1>
+              <p className="text-xs text-gray-500 dark:text-gray-400">Monitoring Dashboard</p>
             </div>
           )}
         </div>
