@@ -14,7 +14,7 @@ import bioboxLogo from '../../assets/biobox-logo.png';
 const Sidebar = ({ currentPage, onNavigate, collapsed, onToggleCollapse }) => {
   const menuItems = [
     { id: 'dashboard', label: 'Dashboard', icon: Home },
-    { id: 'units', label: 'Unit BioBox', icon: MapPin },
+  { id: 'units', label: 'Unit EcoCell', icon: MapPin },
     { id: 'analytics', label: 'Analitik', icon: BarChart3 },
     { id: 'esg-report', label: 'Laporan ESG', icon: FileText },
     { id: 'notifications', label: 'Notifikasi', icon: Bell },
@@ -31,13 +31,13 @@ const Sidebar = ({ currentPage, onNavigate, collapsed, onToggleCollapse }) => {
           <div className="w-8 h-8 flex items-center justify-center">
             <img 
               src={bioboxLogo} 
-              alt="BioBox Logo" 
+              alt="EcoCell Logo" 
               className="w-8 h-8 object-contain"
             />
           </div>
           {!collapsed && (
             <div>
-              <h1 className="text-lg font-bold text-gray-900 dark:text-white">BioBox</h1>
+        <h1 className="text-lg font-bold text-gray-900 dark:text-white">EcoCell</h1>
               <p className="text-xs text-gray-500 dark:text-gray-400">Monitoring Dashboard</p>
             </div>
           )}

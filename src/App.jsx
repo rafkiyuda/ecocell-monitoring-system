@@ -66,9 +66,9 @@ function App() {
         return (
           <div className="space-y-6">
             <div>
-              <h1 className="text-2xl font-bold text-gray-900 dark:text-white">Unit BioBox</h1>
+      <h1 className="text-2xl font-bold text-gray-900 dark:text-white">Unit EcoCell</h1>
               <p className="text-gray-600 dark:text-gray-400 mt-1">
-                Kelola dan pantau semua unit BioBox
+      Kelola dan pantau semua unit EcoCell
               </p>
             </div>
             <Dashboard onUnitSelect={(unitId) => handleNavigation('unit-detail', unitId)} showOnlyUnits={true} />

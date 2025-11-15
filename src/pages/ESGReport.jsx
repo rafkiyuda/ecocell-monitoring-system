@@ -58,7 +58,7 @@ const ESGReport = () => {
           monthlyData.forEach(row => {
             csvContent += `${row.month},${row.energy},${row.waste},${row.co2}\n`;
           });
-          filename = 'biobox-energy-report.csv';
+      filename = 'ecocell-energy-report.csv';
           break;
         
         case 'esg':
@@ -69,7 +69,7 @@ const ESGReport = () => {
           csvContent += `Sampah Diproses,${esgMetrics.wasteProcessed},kg\n`;
           csvContent += `Sampah Organik,${esgMetrics.organicWaste},kg\n`;
           csvContent += `Efisiensi Energi,${esgMetrics.energyEfficiency},%\n`;
-          filename = 'biobox-esg-report.csv';
+      filename = 'ecocell-esg-report.csv';
           break;
         
         case 'impact':
@@ -77,7 +77,7 @@ const ESGReport = () => {
           impactData.forEach(row => {
             csvContent += `${row.name},${row.value}%\n`;
           });
-          filename = 'biobox-impact-report.csv';
+      filename = 'ecocell-impact-report.csv';
           break;
       }
 
@@ -119,7 +119,7 @@ const ESGReport = () => {
         <div>
           <h1 className="text-2xl font-bold text-gray-900 dark:text-white">Laporan Energy & ESG</h1>
           <p className="text-gray-600 dark:text-gray-400 mt-1">
-            Analisis dampak lingkungan dan keberlanjutan BioBox X
+      Analisis dampak lingkungan dan keberlanjutan EcoCell X
           </p>
         </div>
         <div className="flex items-center space-x-3">
@@ -357,7 +357,7 @@ const ESGReport = () => {
             Carbon Negative Impact
           </h3>
           <p className="text-lg text-gray-600 dark:text-gray-400 mb-4">
-            BioBox X telah menghindari <span className="font-bold text-green-600">
+        EcoCell X telah menghindari <span className="font-bold text-green-600">
             {esgMetrics.co2Avoided.toLocaleString('id-ID')} kg CO₂e
             </span> emisi karbon
           </p>

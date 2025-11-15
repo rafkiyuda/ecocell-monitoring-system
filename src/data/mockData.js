@@ -1,4 +1,4 @@
-// Mock data untuk BioBox X Dashboard
+// Mock data untuk EcoCell X Dashboard
 // Data menggunakan timezone Asia/Jakarta
 
 export const locations = [
@@ -12,7 +12,7 @@ export const locations = [
 export const bioboxUnits = [
   {
     id: 'BB001',
-    name: 'BioBox Jakarta Pusat',
+  name: 'EcoCell Jakarta Pusat',
     location: 'Jakarta',
     coordinates: [-6.1751, 106.8650],
     capacity: 500, // kg per hari
@@ -30,7 +30,7 @@ export const bioboxUnits = [
   },
   {
     id: 'BB002',
-    name: 'BioBox Jakarta Selatan',
+  name: 'EcoCell Jakarta Selatan',
     location: 'Jakarta',
     coordinates: [-6.2615, 106.8106],
     capacity: 750,
@@ -48,7 +48,7 @@ export const bioboxUnits = [
   },
   {
     id: 'BB003',
-    name: 'BioBox Bogor Kota',
+  name: 'EcoCell Bogor Kota',
     location: 'Bogor',
     coordinates: [-6.5971, 106.8060],
     capacity: 400,
@@ -66,7 +66,7 @@ export const bioboxUnits = [
   },
   {
     id: 'BB004',
-    name: 'BioBox Depok Margonda',
+  name: 'EcoCell Depok Margonda',
     location: 'Depok',
     coordinates: [-6.3728, 106.8324],
     capacity: 600,
@@ -84,7 +84,7 @@ export const bioboxUnits = [
   },
   {
     id: 'BB005',
-    name: 'BioBox Tangerang BSD',
+  name: 'EcoCell Tangerang BSD',
     location: 'Tangerang',
     coordinates: [-6.3019, 106.6519],
     capacity: 800,
@@ -102,7 +102,7 @@ export const bioboxUnits = [
   },
   {
     id: 'BB006',
-    name: 'BioBox Bekasi Timur',
+  name: 'EcoCell Bekasi Timur',
     location: 'Bekasi',
     coordinates: [-6.2751, 106.9920],
     capacity: 450,
@@ -120,7 +120,7 @@ export const bioboxUnits = [
   },
   {
     id: 'BB007',
-    name: 'BioBox Jakarta Barat',
+  name: 'EcoCell Jakarta Barat',
     location: 'Jakarta',
     coordinates: [-6.1352, 106.7606],
     capacity: 550,
@@ -138,7 +138,7 @@ export const bioboxUnits = [
   },
   {
     id: 'BB008',
-    name: 'BioBox Bogor Sentul',
+  name: 'EcoCell Bogor Sentul',
     location: 'Bogor',
     coordinates: [-6.5589, 106.8361],
     capacity: 350,
@@ -156,7 +156,7 @@ export const bioboxUnits = [
   },
   {
     id: 'BB009',
-    name: 'BioBox Depok UI',
+  name: 'EcoCell Depok UI',
     location: 'Depok',
     coordinates: [-6.3613, 106.8244],
     capacity: 700,
@@ -174,7 +174,7 @@ export const bioboxUnits = [
   },
   {
     id: 'BB010',
-    name: 'BioBox Tangerang Alam Sutera',
+  name: 'EcoCell Tangerang Alam Sutera',
     location: 'Tangerang',
     coordinates: [-6.2275, 106.6630],
     capacity: 650,
@@ -192,7 +192,7 @@ export const bioboxUnits = [
   },
   {
     id: 'BB011',
-    name: 'BioBox Bekasi Harapan Indah',
+  name: 'EcoCell Bekasi Harapan Indah',
     location: 'Bekasi',
     coordinates: [-6.1889, 107.0014],
     capacity: 500,
@@ -210,7 +210,7 @@ export const bioboxUnits = [
   },
   {
     id: 'BB012',
-    name: 'BioBox Jakarta Utara',
+  name: 'EcoCell Jakarta Utara',
     location: 'Jakarta',
     coordinates: [-6.1384, 106.8759],
     capacity: 600,
