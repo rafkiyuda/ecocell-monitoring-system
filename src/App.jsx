@@ -66,9 +66,9 @@ function App() {
         return (
           <div className="space-y-6">
             <div>
-      <h1 className="text-2xl font-bold text-gray-900 dark:text-white">Unit EcoCell</h1>
+              <h1 className="text-2xl font-bold text-gray-900 dark:text-white">Unit BioBox</h1>
               <p className="text-gray-600 dark:text-gray-400 mt-1">
-      Kelola dan pantau semua unit EcoCell
+                Kelola dan pantau semua unit BioBox
               </p>
             </div>
             <Dashboard onUnitSelect={(unitId) => handleNavigation('unit-detail', unitId)} showOnlyUnits={true} />
@@ -191,6 +191,8 @@ function App() {
     }
   };
 
+  const [mobileSidebarOpen, setMobileSidebarOpen] = useState(false);
+
   return (
     <div className="min-h-screen bg-gray-50 dark:bg-gray-900 flex">
       {/* Sidebar */}
@@ -199,6 +201,8 @@ function App() {
         onNavigate={handleNavigation}
         collapsed={sidebarCollapsed}
         onToggleCollapse={() => setSidebarCollapsed(!sidebarCollapsed)}
+        isMobileOpen={mobileSidebarOpen}
+        onCloseMobile={() => setMobileSidebarOpen(false)}
       />
 
       {/* Main Content */}
@@ -208,10 +212,11 @@ function App() {
           darkMode={darkMode}
           onToggleTheme={toggleTheme}
           currentPage={currentPage}
+          onToggleSidebarMobile={() => setMobileSidebarOpen(!mobileSidebarOpen)}
         />
 
         {/* Page Content */}
-        <main className="flex-1 overflow-x-hidden overflow-y-auto bg-gray-50 dark:bg-gray-900 p-6">
+        <main className="flex-1 overflow-x-hidden overflow-y-auto bg-gray-50 dark:bg-gray-900 p-4 sm:p-6">
           {renderPageContent()}
         </main>
       </div>

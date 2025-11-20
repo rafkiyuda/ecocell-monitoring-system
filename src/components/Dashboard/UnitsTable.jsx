@@ -106,7 +106,7 @@ const UnitsTable = ({ units, onUnitClick }) => {
   return (
     <div className="card">
       <div className="flex items-center justify-between mb-6">
-      <h3 className="text-lg font-semibold text-gray-900 dark:text-white">Daftar Unit EcoCell</h3>
+        <h3 className="text-lg font-semibold text-gray-900 dark:text-white">Daftar Unit BioBox</h3>
         <div className="flex items-center space-x-3">
           {/* Search */}
           <div className="relative">
